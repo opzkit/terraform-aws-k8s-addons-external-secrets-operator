@@ -6,6 +6,7 @@
 ### ⚠ BREAKING CHANGES
 
 * **deps:** update External Secrets Operator version to 3.0.0 ([#386](https://github.com/opzkit/terraform-aws-k8s-addons-external-secrets-operator/issues/386))
+  Read the [External Secrets Operator 3.0 migration guide](https://external-secrets.io/v3.0.0/guides/migration-3.0/) before upgrading. `external-secrets.io/v1beta1` is removed from the CRDs, and clusters that still list `v1beta1` in `status.storedVersions` must migrate their stored objects first.
 
 ### Features
 
